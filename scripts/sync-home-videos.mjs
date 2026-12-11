@@ -30,6 +30,8 @@ const LIMIT = 10;
 
 const CSV_URL = 'https://assets.openterface.com/data/youtube.csv';
 const LOCAL_FALLBACKS = [
+  join(ROOT, '../../assets/Openterface_assets/src/data/youtube.csv'),
+  join(ROOT, '../../../assets/Openterface_assets/src/data/youtube.csv'),
   join(ROOT, '../../Openterface_assets/src/data/youtube.csv'),
   join(ROOT, '../../../Openterface_assets/src/data/youtube.csv'),
 ];

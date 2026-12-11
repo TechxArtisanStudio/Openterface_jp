@@ -27,6 +27,8 @@ export function getSocialPostsPaths(options = {}) {
   const marketingRepo = options.marketingRepo ?? resolveMarketingName(marketingRoot);
 
   const assetsCandidates = [
+    join(marketingRoot, '../../assets/Openterface_assets'),
+    join(marketingRoot, '../../../assets/Openterface_assets'),
     join(marketingRoot, '../../Openterface_assets'),
     join(marketingRoot, '../../../Openterface_assets'),
     join(marketingRoot, '../Openterface_assets'),
